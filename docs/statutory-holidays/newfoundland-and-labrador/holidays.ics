@@ -1,0 +1,102 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendar Today//Statutory holidays//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Newfoundland and Labrador statutory holidays
+BEGIN:VEVENT
+UID:2026-01-01-2f1e9ecc3b@calendartoday
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year's Day
+URL:https://thecalendartoday.com/statutory-holidays/newfoundland-and-labrador/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-04-03-991ca89ac0@calendartoday
+DTSTAMP:20260403T000000Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Good Friday
+URL:https://thecalendartoday.com/statutory-holidays/newfoundland-and-labrador/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-07-01-9fabe436ca@calendartoday
+DTSTAMP:20260701T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Memorial Day (Canada Day)
+URL:https://thecalendartoday.com/statutory-holidays/newfoundland-and-labrador/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-07-a363f8b482@calendartoday
+DTSTAMP:20260907T000000Z
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+SUMMARY:Labour Day
+URL:https://thecalendartoday.com/statutory-holidays/newfoundland-and-labrador/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-11-7f48421a55@calendartoday
+DTSTAMP:20261111T000000Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:Remembrance Day (Armistice Day)
+URL:https://thecalendartoday.com/statutory-holidays/newfoundland-and-labrador/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-eec524a7cf@calendartoday
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day
+URL:https://thecalendartoday.com/statutory-holidays/newfoundland-and-labrador/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-01-2f1e9ecc3b@calendartoday
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year's Day
+URL:https://thecalendartoday.com/statutory-holidays/newfoundland-and-labrador/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-26-991ca89ac0@calendartoday
+DTSTAMP:20270326T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday
+URL:https://thecalendartoday.com/statutory-holidays/newfoundland-and-labrador/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-01-9fabe436ca@calendartoday
+DTSTAMP:20270701T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Memorial Day (Canada Day)
+URL:https://thecalendartoday.com/statutory-holidays/newfoundland-and-labrador/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-06-a363f8b482@calendartoday
+DTSTAMP:20270906T000000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:Labour Day
+URL:https://thecalendartoday.com/statutory-holidays/newfoundland-and-labrador/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-11-7f48421a55@calendartoday
+DTSTAMP:20271111T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Remembrance Day (Armistice Day)
+URL:https://thecalendartoday.com/statutory-holidays/newfoundland-and-labrador/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-25-eec524a7cf@calendartoday
+DTSTAMP:20271225T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+URL:https://thecalendartoday.com/statutory-holidays/newfoundland-and-labrador/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,166 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendar Today//Statutory holidays//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Saskatchewan statutory holidays
+BEGIN:VEVENT
+UID:2026-01-01-cb41925561@calendartoday
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year's Day
+URL:https://thecalendartoday.com/statutory-holidays/saskatchewan/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-02-16-6d5e82cffc@calendartoday
+DTSTAMP:20260216T000000Z
+DTSTART;VALUE=DATE:20260216
+DTEND;VALUE=DATE:20260217
+SUMMARY:Family Day
+URL:https://thecalendartoday.com/statutory-holidays/saskatchewan/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-04-03-3d93c8683d@calendartoday
+DTSTAMP:20260403T000000Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Good Friday
+URL:https://thecalendartoday.com/statutory-holidays/saskatchewan/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-05-18-74dc7e8e7b@calendartoday
+DTSTAMP:20260518T000000Z
+DTSTART;VALUE=DATE:20260518
+DTEND;VALUE=DATE:20260519
+SUMMARY:Victoria Day
+URL:https://thecalendartoday.com/statutory-holidays/saskatchewan/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-07-01-002b3da203@calendartoday
+DTSTAMP:20260701T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Canada Day
+URL:https://thecalendartoday.com/statutory-holidays/saskatchewan/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-08-03-1c4a605533@calendartoday
+DTSTAMP:20260803T000000Z
+DTSTART;VALUE=DATE:20260803
+DTEND;VALUE=DATE:20260804
+SUMMARY:Saskatchewan Day
+URL:https://thecalendartoday.com/statutory-holidays/saskatchewan/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-07-fbf25f6a45@calendartoday
+DTSTAMP:20260907T000000Z
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+SUMMARY:Labour Day
+URL:https://thecalendartoday.com/statutory-holidays/saskatchewan/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-12-7df676fb4f@calendartoday
+DTSTAMP:20261012T000000Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+SUMMARY:Thanksgiving Day
+URL:https://thecalendartoday.com/statutory-holidays/saskatchewan/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-11-96eb75121a@calendartoday
+DTSTAMP:20261111T000000Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:Remembrance Day
+URL:https://thecalendartoday.com/statutory-holidays/saskatchewan/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-bfa9548d9e@calendartoday
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day
+URL:https://thecalendartoday.com/statutory-holidays/saskatchewan/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-01-cb41925561@calendartoday
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year's Day
+URL:https://thecalendartoday.com/statutory-holidays/saskatchewan/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-6d5e82cffc@calendartoday
+DTSTAMP:20270215T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Family Day
+URL:https://thecalendartoday.com/statutory-holidays/saskatchewan/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-26-3d93c8683d@calendartoday
+DTSTAMP:20270326T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday
+URL:https://thecalendartoday.com/statutory-holidays/saskatchewan/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-24-74dc7e8e7b@calendartoday
+DTSTAMP:20270524T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:Victoria Day
+URL:https://thecalendartoday.com/statutory-holidays/saskatchewan/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-01-002b3da203@calendartoday
+DTSTAMP:20270701T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Canada Day
+URL:https://thecalendartoday.com/statutory-holidays/saskatchewan/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-02-1c4a605533@calendartoday
+DTSTAMP:20270802T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Saskatchewan Day
+URL:https://thecalendartoday.com/statutory-holidays/saskatchewan/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-06-fbf25f6a45@calendartoday
+DTSTAMP:20270906T000000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:Labour Day
+URL:https://thecalendartoday.com/statutory-holidays/saskatchewan/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-11-7df676fb4f@calendartoday
+DTSTAMP:20271011T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:Thanksgiving Day
+URL:https://thecalendartoday.com/statutory-holidays/saskatchewan/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-11-96eb75121a@calendartoday
+DTSTAMP:20271111T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Remembrance Day
+URL:https://thecalendartoday.com/statutory-holidays/saskatchewan/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-25-bfa9548d9e@calendartoday
+DTSTAMP:20271225T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+URL:https://thecalendartoday.com/statutory-holidays/saskatchewan/
+END:VEVENT
+END:VCALENDAR

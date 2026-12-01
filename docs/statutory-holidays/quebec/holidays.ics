@@ -1,0 +1,134 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendar Today//Statutory holidays//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Quebec statutory holidays
+BEGIN:VEVENT
+UID:2026-01-01-4e7ce913df@calendartoday
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year's Day
+URL:https://thecalendartoday.com/statutory-holidays/quebec/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-04-03-56652ca800@calendartoday
+DTSTAMP:20260403T000000Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Good Friday or Easter Monday
+URL:https://thecalendartoday.com/statutory-holidays/quebec/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-05-18-d90c837d88@calendartoday
+DTSTAMP:20260518T000000Z
+DTSTART;VALUE=DATE:20260518
+DTEND;VALUE=DATE:20260519
+SUMMARY:National Patriots' Day
+URL:https://thecalendartoday.com/statutory-holidays/quebec/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-06-24-d3ace3bf69@calendartoday
+DTSTAMP:20260624T000000Z
+DTSTART;VALUE=DATE:20260624
+DTEND;VALUE=DATE:20260625
+SUMMARY:Fête nationale (Saint-Jean-Baptiste Day)
+URL:https://thecalendartoday.com/statutory-holidays/quebec/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-07-01-6598706f67@calendartoday
+DTSTAMP:20260701T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Canada Day
+URL:https://thecalendartoday.com/statutory-holidays/quebec/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-07-82fe8ce32f@calendartoday
+DTSTAMP:20260907T000000Z
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+SUMMARY:Labour Day
+URL:https://thecalendartoday.com/statutory-holidays/quebec/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-12-232d620eac@calendartoday
+DTSTAMP:20261012T000000Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+SUMMARY:Thanksgiving Day
+URL:https://thecalendartoday.com/statutory-holidays/quebec/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-f4f9237e2b@calendartoday
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day
+URL:https://thecalendartoday.com/statutory-holidays/quebec/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-01-4e7ce913df@calendartoday
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year's Day
+URL:https://thecalendartoday.com/statutory-holidays/quebec/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-26-56652ca800@calendartoday
+DTSTAMP:20270326T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday or Easter Monday
+URL:https://thecalendartoday.com/statutory-holidays/quebec/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-24-d90c837d88@calendartoday
+DTSTAMP:20270524T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:National Patriots' Day
+URL:https://thecalendartoday.com/statutory-holidays/quebec/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-24-d3ace3bf69@calendartoday
+DTSTAMP:20270624T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Fête nationale (Saint-Jean-Baptiste Day)
+URL:https://thecalendartoday.com/statutory-holidays/quebec/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-01-6598706f67@calendartoday
+DTSTAMP:20270701T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Canada Day
+URL:https://thecalendartoday.com/statutory-holidays/quebec/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-06-82fe8ce32f@calendartoday
+DTSTAMP:20270906T000000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:Labour Day
+URL:https://thecalendartoday.com/statutory-holidays/quebec/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-11-232d620eac@calendartoday
+DTSTAMP:20271011T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:Thanksgiving Day
+URL:https://thecalendartoday.com/statutory-holidays/quebec/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-25-f4f9237e2b@calendartoday
+DTSTAMP:20271225T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+URL:https://thecalendartoday.com/statutory-holidays/quebec/
+END:VEVENT
+END:VCALENDAR

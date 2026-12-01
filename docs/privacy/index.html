@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy | Calendar Today</title><meta name="description" content="This site does not ask you to create an account and does not collect personal data through forms. The countdown is calculated in your browser using yo">
+<link rel="canonical" href="https://thecalendartoday.com/privacy/"><meta name="theme-color" content="#EEF3F8">
+<meta property="og:type" content="website"><meta property="og:title" content="Privacy policy | Calendar Today"><meta property="og:url" content="https://thecalendartoday.com/privacy/">
+<link rel="stylesheet" href="https://thecalendartoday.com/cuentas.css?v=ac76c383"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Calendar Today", "item": "https://thecalendartoday.com/"}, {"@type": "ListItem", "position": 2, "name": "Privacy policy", "item": "https://thecalendartoday.com/privacy/"}]}</script></head>
+<body class="f-serif" style="--fondo:#EEF3F8;--texto:#14263A;--suave:#4E6177;--acento:#2E64B8;--suelo:#D9E3EE;--linea:rgba(78,97,119,0.28)" data-pais="">
+
+<header class="w cab"><a class="marca" href="https://thecalendartoday.com/"><i aria-hidden="true"></i>calendar today</a><nav aria-label="Sections"><a href="https://thecalendartoday.com/">Countdowns</a><a href="https://thecalendartoday.com/statutory-holidays/">Canada stat holidays</a><a href="https://thecalendartoday.com/embed/">Add to your site</a><a href="https://calendariohoy.com/cuenta-regresiva/">En español</a></nav></header>
+<main>
+<section class="w heroe"><h1>Privacy policy</h1><p class="detalle">This site does not ask you to create an account and does not collect personal data through forms. The countdown is calculated in your browser using your device’s clock and time zone; that information is not sent to us. The site is hosted on GitHub Pages, which may keep standard server logs. If advertising is added in the future, this page will be updated to explain how ads and cookies are used and how to opt out.</p></section>
+</main>
+<footer class="w pie"><a href="https://thecalendartoday.com/about/">About</a><a href="https://thecalendartoday.com/privacy/">Privacy</a><a href="https://thecalendartoday.com/contact/">Contact</a><span>Dates calculated from public rules and checked every day.</span></footer>
+<script>
+(function(){
+var b=document.body,f=b.getAttribute('data-fecha'),I={"aviso": "In %P? See the date for %P", "hoy": ["It's today", "", ""], "uno": ["", "1", "day to go"], "varios": ["", "2", "days to go"], "eldia": "It's today"};
+document.addEventListener('visibilitychange',function(){document.documentElement.classList.toggle('quieto',document.hidden)});
+var Z={},tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}
+var mio=null;for(var k in Z){if(Z[k].indexOf(tz)>=0)mio=k}
+var av=document.getElementById('aviso'),alt={},pp=b.getAttribute('data-pais');
+if(av&&mio&&alt[mio]&&mio!==pp){var a=document.createElement('a');a.href=alt[mio][1];a.textContent=I.aviso.replace(/%P/g,alt[mio][0]);av.appendChild(a)}
+document.querySelectorAll('[data-pais-fila]').forEach(function(el){if(el.getAttribute('data-pais-fila')===mio)el.setAttribute('aria-current','true')});
+if(!f)return;
+var p=f.split('-'),obj=new Date(+p[0],+p[1]-1,+p[2]);
+function pinta(){
+ var ahora=new Date(),hoy=new Date(ahora.getFullYear(),ahora.getMonth(),ahora.getDate());
+ var n=Math.round((obj-hoy)/864e5),ms=Math.max(0,obj-ahora),h=Math.floor(ms/36e5);
+ var t=n<=0?I.hoy:n===1?I.uno:[I.varios[0],String(n),I.varios[2]];
+ var num=document.getElementById('num');if(num&&n>=0){num.innerHTML='';if(t[0])num.appendChild(document.createTextNode(t[0]+' '));var bb=document.createElement('b');bb.textContent=t[1];num.appendChild(bb);if(t[2])num.appendChild(document.createTextNode(' '+t[2]))}
+ var r=document.getElementById('reloj-txt');if(r)r.textContent=n<=0?I.eldia:Math.floor(h/24)+' d '+(h%24)+' h '+Math.floor(ms%36e5/6e4)+' min';
+}
+pinta();setInterval(pinta,30000);
+})();
+</script>
+</body></html>

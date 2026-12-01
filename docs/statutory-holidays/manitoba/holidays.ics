@@ -1,0 +1,150 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendar Today//Statutory holidays//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Manitoba statutory holidays
+BEGIN:VEVENT
+UID:2026-01-01-272cfead1e@calendartoday
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year's Day
+URL:https://thecalendartoday.com/statutory-holidays/manitoba/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-02-16-e15682b99c@calendartoday
+DTSTAMP:20260216T000000Z
+DTSTART;VALUE=DATE:20260216
+DTEND;VALUE=DATE:20260217
+SUMMARY:Louis Riel Day
+URL:https://thecalendartoday.com/statutory-holidays/manitoba/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-04-03-ea4c02a861@calendartoday
+DTSTAMP:20260403T000000Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Good Friday
+URL:https://thecalendartoday.com/statutory-holidays/manitoba/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-05-18-8a7590e6f7@calendartoday
+DTSTAMP:20260518T000000Z
+DTSTART;VALUE=DATE:20260518
+DTEND;VALUE=DATE:20260519
+SUMMARY:Victoria Day
+URL:https://thecalendartoday.com/statutory-holidays/manitoba/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-07-01-9b11b05a29@calendartoday
+DTSTAMP:20260701T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Canada Day
+URL:https://thecalendartoday.com/statutory-holidays/manitoba/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-07-f4569c0403@calendartoday
+DTSTAMP:20260907T000000Z
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+SUMMARY:Labour Day
+URL:https://thecalendartoday.com/statutory-holidays/manitoba/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-30-6817cdc29a@calendartoday
+DTSTAMP:20260930T000000Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:Orange Shirt Day (National Day for Truth and Reconciliation)
+URL:https://thecalendartoday.com/statutory-holidays/manitoba/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-10-12-60f950e330@calendartoday
+DTSTAMP:20261012T000000Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+SUMMARY:Thanksgiving Day
+URL:https://thecalendartoday.com/statutory-holidays/manitoba/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-c8397f6e07@calendartoday
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day
+URL:https://thecalendartoday.com/statutory-holidays/manitoba/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-01-272cfead1e@calendartoday
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year's Day
+URL:https://thecalendartoday.com/statutory-holidays/manitoba/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-e15682b99c@calendartoday
+DTSTAMP:20270215T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Louis Riel Day
+URL:https://thecalendartoday.com/statutory-holidays/manitoba/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-26-ea4c02a861@calendartoday
+DTSTAMP:20270326T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday
+URL:https://thecalendartoday.com/statutory-holidays/manitoba/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-24-8a7590e6f7@calendartoday
+DTSTAMP:20270524T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:Victoria Day
+URL:https://thecalendartoday.com/statutory-holidays/manitoba/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-01-9b11b05a29@calendartoday
+DTSTAMP:20270701T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Canada Day
+URL:https://thecalendartoday.com/statutory-holidays/manitoba/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-06-f4569c0403@calendartoday
+DTSTAMP:20270906T000000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:Labour Day
+URL:https://thecalendartoday.com/statutory-holidays/manitoba/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-30-6817cdc29a@calendartoday
+DTSTAMP:20270930T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Orange Shirt Day (National Day for Truth and Reconciliation)
+URL:https://thecalendartoday.com/statutory-holidays/manitoba/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-11-60f950e330@calendartoday
+DTSTAMP:20271011T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:Thanksgiving Day
+URL:https://thecalendartoday.com/statutory-holidays/manitoba/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-25-c8397f6e07@calendartoday
+DTSTAMP:20271225T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+URL:https://thecalendartoday.com/statutory-holidays/manitoba/
+END:VEVENT
+END:VCALENDAR

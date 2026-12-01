@@ -1,0 +1,102 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendar Today//Statutory holidays//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Nova Scotia statutory holidays
+BEGIN:VEVENT
+UID:2026-01-01-8298744d77@calendartoday
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:New Year's Day
+URL:https://thecalendartoday.com/statutory-holidays/nova-scotia/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-02-16-96f3a751b8@calendartoday
+DTSTAMP:20260216T000000Z
+DTSTART;VALUE=DATE:20260216
+DTEND;VALUE=DATE:20260217
+SUMMARY:Nova Scotia Heritage Day
+URL:https://thecalendartoday.com/statutory-holidays/nova-scotia/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-04-03-e282423933@calendartoday
+DTSTAMP:20260403T000000Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:Good Friday
+URL:https://thecalendartoday.com/statutory-holidays/nova-scotia/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-07-01-fdfa96c4d7@calendartoday
+DTSTAMP:20260701T000000Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:Canada Day
+URL:https://thecalendartoday.com/statutory-holidays/nova-scotia/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-07-3fc0a8ee0e@calendartoday
+DTSTAMP:20260907T000000Z
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+SUMMARY:Labour Day
+URL:https://thecalendartoday.com/statutory-holidays/nova-scotia/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-3da7fd65e2@calendartoday
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas Day
+URL:https://thecalendartoday.com/statutory-holidays/nova-scotia/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-01-8298744d77@calendartoday
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year's Day
+URL:https://thecalendartoday.com/statutory-holidays/nova-scotia/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-96f3a751b8@calendartoday
+DTSTAMP:20270215T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Nova Scotia Heritage Day
+URL:https://thecalendartoday.com/statutory-holidays/nova-scotia/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-26-e282423933@calendartoday
+DTSTAMP:20270326T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday
+URL:https://thecalendartoday.com/statutory-holidays/nova-scotia/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-01-fdfa96c4d7@calendartoday
+DTSTAMP:20270701T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Canada Day
+URL:https://thecalendartoday.com/statutory-holidays/nova-scotia/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-06-3fc0a8ee0e@calendartoday
+DTSTAMP:20270906T000000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:Labour Day
+URL:https://thecalendartoday.com/statutory-holidays/nova-scotia/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-25-3da7fd65e2@calendartoday
+DTSTAMP:20271225T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day
+URL:https://thecalendartoday.com/statutory-holidays/nova-scotia/
+END:VEVENT
+END:VCALENDAR
