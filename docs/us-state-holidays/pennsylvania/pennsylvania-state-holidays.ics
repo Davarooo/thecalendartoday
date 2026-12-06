@@ -1,0 +1,110 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendar Today//Statutory holidays//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Pennsylvania state holidays
+BEGIN:VEVENT
+UID:2027-01-01-fc3739d550@calendartoday
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year's Day
+URL:https://thecalendartoday.com/us-state-holidays/pennsylvania/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-18-bcd6a21346@calendartoday
+DTSTAMP:20270118T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Martin Luther King Jr. Day
+URL:https://thecalendartoday.com/us-state-holidays/pennsylvania/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-82aec5e6df@calendartoday
+DTSTAMP:20270215T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Presidents' Day
+URL:https://thecalendartoday.com/us-state-holidays/pennsylvania/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-31-20cd4e296c@calendartoday
+DTSTAMP:20270531T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Memorial Day
+URL:https://thecalendartoday.com/us-state-holidays/pennsylvania/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-18-f8a7b4669a@calendartoday
+DTSTAMP:20270618T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Juneteenth National Freedom Day
+URL:https://thecalendartoday.com/us-state-holidays/pennsylvania/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-05-d82455285a@calendartoday
+DTSTAMP:20270705T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:Independence Day
+URL:https://thecalendartoday.com/us-state-holidays/pennsylvania/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-06-cce21deaa4@calendartoday
+DTSTAMP:20270906T000000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:Labor Day
+URL:https://thecalendartoday.com/us-state-holidays/pennsylvania/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-11-b32f16eb6d@calendartoday
+DTSTAMP:20271011T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:Indigenous Peoples' Day
+URL:https://thecalendartoday.com/us-state-holidays/pennsylvania/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-11-bbfcb17928@calendartoday
+DTSTAMP:20271111T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Veterans Day
+URL:https://thecalendartoday.com/us-state-holidays/pennsylvania/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-25-87814ed0aa@calendartoday
+DTSTAMP:20271125T000000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Thanksgiving Day
+URL:https://thecalendartoday.com/us-state-holidays/pennsylvania/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-26-52c5a8f861@calendartoday
+DTSTAMP:20271126T000000Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:Day after Thanksgiving
+URL:https://thecalendartoday.com/us-state-holidays/pennsylvania/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-24-d02cee8633@calendartoday
+DTSTAMP:20271224T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Christmas Day
+URL:https://thecalendartoday.com/us-state-holidays/pennsylvania/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-31-4da785fdbf@calendartoday
+DTSTAMP:20271231T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:New Year's Day 2028
+URL:https://thecalendartoday.com/us-state-holidays/pennsylvania/
+END:VEVENT
+END:VCALENDAR

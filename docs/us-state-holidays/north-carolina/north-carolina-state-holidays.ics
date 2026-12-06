@@ -1,0 +1,102 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendar Today//Statutory holidays//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:North Carolina state holidays
+BEGIN:VEVENT
+UID:2027-01-01-c51962c851@calendartoday
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year's Day
+URL:https://thecalendartoday.com/us-state-holidays/north-carolina/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-18-f4feb7add6@calendartoday
+DTSTAMP:20270118T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Martin Luther King Jr. Day
+URL:https://thecalendartoday.com/us-state-holidays/north-carolina/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-26-4dc07b0ff8@calendartoday
+DTSTAMP:20270326T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday
+URL:https://thecalendartoday.com/us-state-holidays/north-carolina/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-31-3fd5b16f52@calendartoday
+DTSTAMP:20270531T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Memorial Day
+URL:https://thecalendartoday.com/us-state-holidays/north-carolina/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-05-040e21dd69@calendartoday
+DTSTAMP:20270705T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:Independence Day
+URL:https://thecalendartoday.com/us-state-holidays/north-carolina/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-06-563f84f833@calendartoday
+DTSTAMP:20270906T000000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:Labor Day
+URL:https://thecalendartoday.com/us-state-holidays/north-carolina/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-11-b248a31e0a@calendartoday
+DTSTAMP:20271111T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Veterans Day
+URL:https://thecalendartoday.com/us-state-holidays/north-carolina/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-25-0702185a7e@calendartoday
+DTSTAMP:20271125T000000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Thanksgiving Day
+URL:https://thecalendartoday.com/us-state-holidays/north-carolina/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-26-0785a5d80b@calendartoday
+DTSTAMP:20271126T000000Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:Day after Thanksgiving
+URL:https://thecalendartoday.com/us-state-holidays/north-carolina/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-23-27c4e16f0c@calendartoday
+DTSTAMP:20271223T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Christmas holiday
+URL:https://thecalendartoday.com/us-state-holidays/north-carolina/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-24-27c4e16f0c@calendartoday
+DTSTAMP:20271224T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Christmas holiday
+URL:https://thecalendartoday.com/us-state-holidays/north-carolina/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-27-27c4e16f0c@calendartoday
+DTSTAMP:20271227T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Christmas holiday
+URL:https://thecalendartoday.com/us-state-holidays/north-carolina/
+END:VEVENT
+END:VCALENDAR
