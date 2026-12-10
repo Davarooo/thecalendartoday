@@ -1,0 +1,214 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendar Today//Statutory holidays//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Aish payment dates 2027
+BEGIN:VEVENT
+UID:2026-11-25-07ead25a1d@calendartoday
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:AISH and ADAP payment
+URL:https://thecalendartoday.com/aish-payment-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-25-a454aa7ae2@calendartoday
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Income Support payment
+URL:https://thecalendartoday.com/aish-payment-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-07ead25a1d@calendartoday
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:AISH and ADAP payment
+URL:https://thecalendartoday.com/aish-payment-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22-a454aa7ae2@calendartoday
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Income Support payment
+URL:https://thecalendartoday.com/aish-payment-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-26-14108bb63d@calendartoday
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:AISH and ADAP payment (expected)
+URL:https://thecalendartoday.com/aish-payment-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-26-8f1167c65e@calendartoday
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Income Support payment (expected)
+URL:https://thecalendartoday.com/aish-payment-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-23-14108bb63d@calendartoday
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:AISH and ADAP payment (expected)
+URL:https://thecalendartoday.com/aish-payment-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-23-8f1167c65e@calendartoday
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Income Support payment (expected)
+URL:https://thecalendartoday.com/aish-payment-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-24-14108bb63d@calendartoday
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:AISH and ADAP payment (expected)
+URL:https://thecalendartoday.com/aish-payment-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-24-8f1167c65e@calendartoday
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Income Support payment (expected)
+URL:https://thecalendartoday.com/aish-payment-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-27-14108bb63d@calendartoday
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:AISH and ADAP payment (expected)
+URL:https://thecalendartoday.com/aish-payment-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-27-8f1167c65e@calendartoday
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:Income Support payment (expected)
+URL:https://thecalendartoday.com/aish-payment-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-26-14108bb63d@calendartoday
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:AISH and ADAP payment (expected)
+URL:https://thecalendartoday.com/aish-payment-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-26-8f1167c65e@calendartoday
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:Income Support payment (expected)
+URL:https://thecalendartoday.com/aish-payment-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-25-14108bb63d@calendartoday
+DTSTAMP:20270625T000000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:AISH and ADAP payment (expected)
+URL:https://thecalendartoday.com/aish-payment-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-25-8f1167c65e@calendartoday
+DTSTAMP:20270625T000000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:Income Support payment (expected)
+URL:https://thecalendartoday.com/aish-payment-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-27-14108bb63d@calendartoday
+DTSTAMP:20270727T000000Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+SUMMARY:AISH and ADAP payment (expected)
+URL:https://thecalendartoday.com/aish-payment-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-27-8f1167c65e@calendartoday
+DTSTAMP:20270727T000000Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+SUMMARY:Income Support payment (expected)
+URL:https://thecalendartoday.com/aish-payment-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-26-14108bb63d@calendartoday
+DTSTAMP:20270826T000000Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:AISH and ADAP payment (expected)
+URL:https://thecalendartoday.com/aish-payment-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-26-8f1167c65e@calendartoday
+DTSTAMP:20270826T000000Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:Income Support payment (expected)
+URL:https://thecalendartoday.com/aish-payment-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-24-14108bb63d@calendartoday
+DTSTAMP:20270924T000000Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:AISH and ADAP payment (expected)
+URL:https://thecalendartoday.com/aish-payment-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-24-8f1167c65e@calendartoday
+DTSTAMP:20270924T000000Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:Income Support payment (expected)
+URL:https://thecalendartoday.com/aish-payment-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-26-14108bb63d@calendartoday
+DTSTAMP:20271026T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+SUMMARY:AISH and ADAP payment (expected)
+URL:https://thecalendartoday.com/aish-payment-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-26-8f1167c65e@calendartoday
+DTSTAMP:20271026T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+SUMMARY:Income Support payment (expected)
+URL:https://thecalendartoday.com/aish-payment-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-25-14108bb63d@calendartoday
+DTSTAMP:20271125T000000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:AISH and ADAP payment (expected)
+URL:https://thecalendartoday.com/aish-payment-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-25-8f1167c65e@calendartoday
+DTSTAMP:20271125T000000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Income Support payment (expected)
+URL:https://thecalendartoday.com/aish-payment-dates/
+END:VEVENT
+END:VCALENDAR

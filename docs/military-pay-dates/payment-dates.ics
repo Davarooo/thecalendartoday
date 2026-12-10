@@ -1,0 +1,422 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendar Today//Statutory holidays//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Military pay dates 2027
+BEGIN:VEVENT
+UID:2026-12-15-f3b823ecd3@calendartoday
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Active duty, mid-month payment
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-0a173f6349@calendartoday
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Active duty, end of month payment
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-f0aa907cfa@calendartoday
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Retired pay payment
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-04-8ae5b45a38@calendartoday
+DTSTAMP:20270104T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Annuitant pay payment
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-cc698d4a56@calendartoday
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Active duty, mid-month payment (expected)
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-01-da7092d283@calendartoday
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Active duty, end of month payment (expected)
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-01-f0aa907cfa@calendartoday
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Retired pay payment
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-01-8ae5b45a38@calendartoday
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Annuitant pay payment
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-cc698d4a56@calendartoday
+DTSTAMP:20270212T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Active duty, mid-month payment (expected)
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-da7092d283@calendartoday
+DTSTAMP:20270301T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Active duty, end of month payment (expected)
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-f0aa907cfa@calendartoday
+DTSTAMP:20270301T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Retired pay payment
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-01-8ae5b45a38@calendartoday
+DTSTAMP:20270301T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Annuitant pay payment
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-15-cc698d4a56@calendartoday
+DTSTAMP:20270315T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Active duty, mid-month payment (expected)
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-01-da7092d283@calendartoday
+DTSTAMP:20270401T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Active duty, end of month payment (expected)
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-01-f0aa907cfa@calendartoday
+DTSTAMP:20270401T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Retired pay payment
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-01-8ae5b45a38@calendartoday
+DTSTAMP:20270401T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Annuitant pay payment
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-15-cc698d4a56@calendartoday
+DTSTAMP:20270415T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Active duty, mid-month payment (expected)
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-30-da7092d283@calendartoday
+DTSTAMP:20270430T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Active duty, end of month payment (expected)
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-30-f0aa907cfa@calendartoday
+DTSTAMP:20270430T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Retired pay payment
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-03-8ae5b45a38@calendartoday
+DTSTAMP:20270503T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Annuitant pay payment
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-14-cc698d4a56@calendartoday
+DTSTAMP:20270514T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:Active duty, mid-month payment (expected)
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-01-da7092d283@calendartoday
+DTSTAMP:20270601T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Active duty, end of month payment (expected)
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-01-f0aa907cfa@calendartoday
+DTSTAMP:20270601T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Retired pay payment
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-01-8ae5b45a38@calendartoday
+DTSTAMP:20270601T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Annuitant pay payment
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-15-cc698d4a56@calendartoday
+DTSTAMP:20270615T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Active duty, mid-month payment (expected)
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-01-da7092d283@calendartoday
+DTSTAMP:20270701T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Active duty, end of month payment (expected)
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-01-f0aa907cfa@calendartoday
+DTSTAMP:20270701T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Retired pay payment
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-01-8ae5b45a38@calendartoday
+DTSTAMP:20270701T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Annuitant pay payment
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-15-cc698d4a56@calendartoday
+DTSTAMP:20270715T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Active duty, mid-month payment (expected)
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-30-da7092d283@calendartoday
+DTSTAMP:20270730T000000Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:Active duty, end of month payment (expected)
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-30-f0aa907cfa@calendartoday
+DTSTAMP:20270730T000000Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:Retired pay payment
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-02-8ae5b45a38@calendartoday
+DTSTAMP:20270802T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Annuitant pay payment
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-13-cc698d4a56@calendartoday
+DTSTAMP:20270813T000000Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:Active duty, mid-month payment (expected)
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-01-da7092d283@calendartoday
+DTSTAMP:20270901T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Active duty, end of month payment (expected)
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-01-f0aa907cfa@calendartoday
+DTSTAMP:20270901T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Retired pay payment
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-01-8ae5b45a38@calendartoday
+DTSTAMP:20270901T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Annuitant pay payment
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-15-cc698d4a56@calendartoday
+DTSTAMP:20270915T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Active duty, mid-month payment (expected)
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-01-da7092d283@calendartoday
+DTSTAMP:20271001T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Active duty, end of month payment (expected)
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-01-f0aa907cfa@calendartoday
+DTSTAMP:20271001T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Retired pay payment
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-01-8ae5b45a38@calendartoday
+DTSTAMP:20271001T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Annuitant pay payment
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-15-cc698d4a56@calendartoday
+DTSTAMP:20271015T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:Active duty, mid-month payment (expected)
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-01-da7092d283@calendartoday
+DTSTAMP:20271101T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Active duty, end of month payment (expected)
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-01-f0aa907cfa@calendartoday
+DTSTAMP:20271101T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Retired pay payment
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-01-8ae5b45a38@calendartoday
+DTSTAMP:20271101T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Annuitant pay payment
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-15-cc698d4a56@calendartoday
+DTSTAMP:20271115T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:Active duty, mid-month payment (expected)
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-01-da7092d283@calendartoday
+DTSTAMP:20271201T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Active duty, end of month payment (expected)
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-01-f0aa907cfa@calendartoday
+DTSTAMP:20271201T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Retired pay payment
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-01-8ae5b45a38@calendartoday
+DTSTAMP:20271201T000000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Annuitant pay payment
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-15-cc698d4a56@calendartoday
+DTSTAMP:20271215T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Active duty, mid-month payment (expected)
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-31-da7092d283@calendartoday
+DTSTAMP:20271231T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Active duty, end of month payment (expected)
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-31-f0aa907cfa@calendartoday
+DTSTAMP:20271231T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Retired pay payment
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-01-03-8ae5b45a38@calendartoday
+DTSTAMP:20280103T000000Z
+DTSTART;VALUE=DATE:20280103
+DTEND;VALUE=DATE:20280104
+SUMMARY:Annuitant pay payment
+URL:https://thecalendartoday.com/military-pay-dates/
+END:VEVENT
+END:VCALENDAR
