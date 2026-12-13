@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendar Today//Statutory holidays//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Ramadan and Eid al-Fitr 2027
+BEGIN:VEVENT
+UID:2027-02-08-bae4623595@calendartoday
+DTSTAMP:20270208T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Ramadan 2027 begins (expected, moon sighting)
+URL:https://thecalendartoday.com/ramadan/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-09-e856c0bd6f@calendartoday
+DTSTAMP:20270309T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Eid al-Fitr 2027 (expected, moon sighting)
+URL:https://thecalendartoday.com/ramadan/
+END:VEVENT
+END:VCALENDAR

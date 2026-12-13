@@ -1,7 +1,7 @@
 {
 "https://thecalendartoday.com/": {
 "fecha": "2026-12-13",
-"huella": "a9c59a5d31962ca8"
+"huella": "f815433c9496bee0"
 },
 "https://thecalendartoday.com/about/": {
 "fecha": "2026-12-13",
@@ -174,6 +174,10 @@
 "https://thecalendartoday.com/privacy/": {
 "fecha": "2026-12-13",
 "huella": "55c9d46c63c6f505"
+},
+"https://thecalendartoday.com/ramadan/": {
+"fecha": "2026-12-13",
+"huella": "d249fc5fd65f94b4"
 },
 "https://thecalendartoday.com/social-security-payment-schedule/": {
 "fecha": "2026-12-13",
