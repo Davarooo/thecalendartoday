@@ -1,11 +1,11 @@
 {
 "https://thecalendartoday.com/": {
 "fecha": "2026-12-22",
-"huella": "14b07f4421325f05"
+"huella": "addd87133bcf2ec6"
 },
 "https://thecalendartoday.com/about/": {
-"fecha": "2026-12-15",
-"huella": "0eda1e53440047e7"
+"fecha": "2026-12-22",
+"huella": "a3f8af72f8e5aee2"
 },
 "https://thecalendartoday.com/aish-payment-dates/": {
 "fecha": "2026-12-22",
@@ -28,8 +28,8 @@
 "huella": "c6f4bc5deb31e796"
 },
 "https://thecalendartoday.com/christmas-holidays/": {
-"fecha": "2026-12-16",
-"huella": "16a89a003c169a7c"
+"fecha": "2026-12-22",
+"huella": "37cdd8bc96c50c7e"
 },
 "https://thecalendartoday.com/christmas/": {
 "fecha": "2026-12-22",
@@ -37,7 +37,7 @@
 },
 "https://thecalendartoday.com/columbus-day/": {
 "fecha": "2026-12-22",
-"huella": "2c67a94920692218"
+"huella": "b137a6380dcdc4b7"
 },
 "https://thecalendartoday.com/contact/": {
 "fecha": "2026-12-15",
@@ -48,8 +48,8 @@
 "huella": "8946cf5b5ecc0796"
 },
 "https://thecalendartoday.com/daylight-saving-time/": {
-"fecha": "2026-12-16",
-"huella": "cca28387226b1f1a"
+"fecha": "2026-12-22",
+"huella": "1f16054408cac624"
 },
 "https://thecalendartoday.com/days-until-calculator/": {
 "fecha": "2026-12-22",
@@ -81,11 +81,11 @@
 },
 "https://thecalendartoday.com/first-day-of-spring/": {
 "fecha": "2026-12-22",
-"huella": "64e635d6ce13e6b9"
+"huella": "e8a2e903b8fd56e4"
 },
 "https://thecalendartoday.com/first-day-of-summer/": {
 "fecha": "2026-12-22",
-"huella": "56cbb67c16aec8b1"
+"huella": "482012bf9f7918d3"
 },
 "https://thecalendartoday.com/first-day-of-winter/": {
 "fecha": "2026-12-22",
@@ -93,7 +93,7 @@
 },
 "https://thecalendartoday.com/fourth-of-july/": {
 "fecha": "2026-12-22",
-"huella": "a0217893acbeaa58"
+"huella": "22706963750cda70"
 },
 "https://thecalendartoday.com/full-moon-calendar/": {
 "fecha": "2026-12-22",
@@ -113,11 +113,11 @@
 },
 "https://thecalendartoday.com/is-today-a-holiday/": {
 "fecha": "2026-12-22",
-"huella": "44bd639d8c954561"
+"huella": "e8689c6951cba9d0"
 },
 "https://thecalendartoday.com/juneteenth/": {
 "fecha": "2026-12-22",
-"huella": "30a7c53e426b99d4"
+"huella": "7e69626af8ef1325"
 },
 "https://thecalendartoday.com/labor-day/": {
 "fecha": "2026-12-22",
@@ -169,7 +169,7 @@
 },
 "https://thecalendartoday.com/presidents-day/": {
 "fecha": "2026-12-22",
-"huella": "9fad2a4846dffb34"
+"huella": "6b67a71a966197b2"
 },
 "https://thecalendartoday.com/privacy/": {
 "fecha": "2026-12-15",
@@ -249,7 +249,7 @@
 },
 "https://thecalendartoday.com/super-bowl/": {
 "fecha": "2026-12-22",
-"huella": "c67b15692b52d5d3"
+"huella": "cf19866ed2b20d06"
 },
 "https://thecalendartoday.com/terms/": {
 "fecha": "2026-12-15",
@@ -280,48 +280,208 @@
 "huella": "ea4708bff3fecdf5"
 },
 "https://thecalendartoday.com/us-state-holidays/": {
-"fecha": "2026-12-15",
-"huella": "515735a537350eb8"
+"fecha": "2026-12-22",
+"huella": "59e4390d169fe3ee"
+},
+"https://thecalendartoday.com/us-state-holidays/alabama/": {
+"fecha": "2026-12-22",
+"huella": "b264e9ea3a7214e9"
+},
+"https://thecalendartoday.com/us-state-holidays/alaska/": {
+"fecha": "2026-12-22",
+"huella": "683b0591e620d25c"
+},
+"https://thecalendartoday.com/us-state-holidays/arizona/": {
+"fecha": "2026-12-22",
+"huella": "41d19ba21c1f1db7"
+},
+"https://thecalendartoday.com/us-state-holidays/arkansas/": {
+"fecha": "2026-12-22",
+"huella": "ccaa5c0583658921"
 },
 "https://thecalendartoday.com/us-state-holidays/california/": {
-"fecha": "2026-12-16",
-"huella": "b35cf1a35ce53e5c"
+"fecha": "2026-12-22",
+"huella": "7fcd2cd0089005fc"
+},
+"https://thecalendartoday.com/us-state-holidays/colorado/": {
+"fecha": "2026-12-22",
+"huella": "52ee0153bc92bf87"
+},
+"https://thecalendartoday.com/us-state-holidays/connecticut/": {
+"fecha": "2026-12-22",
+"huella": "7342b53161386ada"
+},
+"https://thecalendartoday.com/us-state-holidays/delaware/": {
+"fecha": "2026-12-22",
+"huella": "679628c44a25a61e"
 },
 "https://thecalendartoday.com/us-state-holidays/florida/": {
-"fecha": "2026-12-16",
-"huella": "61dc921df4575881"
+"fecha": "2026-12-22",
+"huella": "7ebedcd082281ce0"
 },
 "https://thecalendartoday.com/us-state-holidays/georgia/": {
-"fecha": "2026-12-16",
-"huella": "df4cc7b9e0dc0229"
+"fecha": "2026-12-22",
+"huella": "d063ffeee59e9358"
+},
+"https://thecalendartoday.com/us-state-holidays/hawaii/": {
+"fecha": "2026-12-22",
+"huella": "904d46b195cde370"
+},
+"https://thecalendartoday.com/us-state-holidays/idaho/": {
+"fecha": "2026-12-22",
+"huella": "a4ec97c69cae5bd0"
 },
 "https://thecalendartoday.com/us-state-holidays/illinois/": {
-"fecha": "2026-12-16",
-"huella": "d76f15a070bad6f6"
+"fecha": "2026-12-22",
+"huella": "2518e4fae8c5aaa5"
+},
+"https://thecalendartoday.com/us-state-holidays/indiana/": {
+"fecha": "2026-12-22",
+"huella": "d53095e7b52147b1"
+},
+"https://thecalendartoday.com/us-state-holidays/iowa/": {
+"fecha": "2026-12-22",
+"huella": "7b4fdb56fd6e56e2"
+},
+"https://thecalendartoday.com/us-state-holidays/kansas/": {
+"fecha": "2026-12-22",
+"huella": "c81380f2dc2dcdc5"
+},
+"https://thecalendartoday.com/us-state-holidays/kentucky/": {
+"fecha": "2026-12-22",
+"huella": "214989c5344975d9"
+},
+"https://thecalendartoday.com/us-state-holidays/louisiana/": {
+"fecha": "2026-12-22",
+"huella": "12993f544e47907c"
+},
+"https://thecalendartoday.com/us-state-holidays/maine/": {
+"fecha": "2026-12-22",
+"huella": "a14ecdbc0268628a"
+},
+"https://thecalendartoday.com/us-state-holidays/maryland/": {
+"fecha": "2026-12-22",
+"huella": "cda4854d12be59ff"
+},
+"https://thecalendartoday.com/us-state-holidays/massachusetts/": {
+"fecha": "2026-12-22",
+"huella": "519a208d9e92f9b5"
 },
 "https://thecalendartoday.com/us-state-holidays/michigan/": {
-"fecha": "2026-12-16",
-"huella": "cd7d731c3772ce50"
+"fecha": "2026-12-22",
+"huella": "ae8c92987c0045b7"
+},
+"https://thecalendartoday.com/us-state-holidays/minnesota/": {
+"fecha": "2026-12-22",
+"huella": "f45a986062e18c53"
+},
+"https://thecalendartoday.com/us-state-holidays/mississippi/": {
+"fecha": "2026-12-22",
+"huella": "d1006c211291c9e8"
+},
+"https://thecalendartoday.com/us-state-holidays/missouri/": {
+"fecha": "2026-12-22",
+"huella": "1481f49b73cbc58a"
+},
+"https://thecalendartoday.com/us-state-holidays/montana/": {
+"fecha": "2026-12-22",
+"huella": "d926a851001d5033"
+},
+"https://thecalendartoday.com/us-state-holidays/nebraska/": {
+"fecha": "2026-12-22",
+"huella": "8daf76ef20bd117b"
+},
+"https://thecalendartoday.com/us-state-holidays/nevada/": {
+"fecha": "2026-12-22",
+"huella": "710ec792c7da916f"
+},
+"https://thecalendartoday.com/us-state-holidays/new-hampshire/": {
+"fecha": "2026-12-22",
+"huella": "44363529c8a93d15"
+},
+"https://thecalendartoday.com/us-state-holidays/new-jersey/": {
+"fecha": "2026-12-22",
+"huella": "94360a1a302b3b5c"
+},
+"https://thecalendartoday.com/us-state-holidays/new-mexico/": {
+"fecha": "2026-12-22",
+"huella": "83cc6e487d187a96"
 },
 "https://thecalendartoday.com/us-state-holidays/new-york/": {
-"fecha": "2026-12-16",
-"huella": "4ab91a104da64cb9"
+"fecha": "2026-12-22",
+"huella": "063da49c26d0c68a"
 },
 "https://thecalendartoday.com/us-state-holidays/north-carolina/": {
-"fecha": "2026-12-16",
-"huella": "d293fa7616cdb5a9"
+"fecha": "2026-12-22",
+"huella": "53fc86a549d68db1"
+},
+"https://thecalendartoday.com/us-state-holidays/north-dakota/": {
+"fecha": "2026-12-22",
+"huella": "399d437cb3c8b897"
 },
 "https://thecalendartoday.com/us-state-holidays/ohio/": {
-"fecha": "2026-12-16",
-"huella": "629a9a338ff8de95"
+"fecha": "2026-12-22",
+"huella": "8daa1ad70f6bdb9b"
+},
+"https://thecalendartoday.com/us-state-holidays/oklahoma/": {
+"fecha": "2026-12-22",
+"huella": "8631a319350b8651"
+},
+"https://thecalendartoday.com/us-state-holidays/oregon/": {
+"fecha": "2026-12-22",
+"huella": "ebb0a059542d4387"
 },
 "https://thecalendartoday.com/us-state-holidays/pennsylvania/": {
-"fecha": "2026-12-16",
-"huella": "1220b6308f08ebe2"
+"fecha": "2026-12-22",
+"huella": "4b34e282daa3a5c3"
+},
+"https://thecalendartoday.com/us-state-holidays/rhode-island/": {
+"fecha": "2026-12-22",
+"huella": "bad7f5f4bddf357b"
+},
+"https://thecalendartoday.com/us-state-holidays/south-carolina/": {
+"fecha": "2026-12-22",
+"huella": "049ad49e4baba69d"
+},
+"https://thecalendartoday.com/us-state-holidays/south-dakota/": {
+"fecha": "2026-12-22",
+"huella": "6cbbc965ff6bbdc2"
+},
+"https://thecalendartoday.com/us-state-holidays/tennessee/": {
+"fecha": "2026-12-22",
+"huella": "043848768ad1ae77"
 },
 "https://thecalendartoday.com/us-state-holidays/texas/": {
-"fecha": "2026-12-16",
-"huella": "da4b7086ec9d2cee"
+"fecha": "2026-12-22",
+"huella": "1122afab0f5d55c5"
+},
+"https://thecalendartoday.com/us-state-holidays/utah/": {
+"fecha": "2026-12-22",
+"huella": "d793a0dfceeeb154"
+},
+"https://thecalendartoday.com/us-state-holidays/vermont/": {
+"fecha": "2026-12-22",
+"huella": "659b48838884d0a9"
+},
+"https://thecalendartoday.com/us-state-holidays/virginia/": {
+"fecha": "2026-12-22",
+"huella": "dfcbcc9e4668fc87"
+},
+"https://thecalendartoday.com/us-state-holidays/washington/": {
+"fecha": "2026-12-22",
+"huella": "bd4f52be0a7adb8d"
+},
+"https://thecalendartoday.com/us-state-holidays/west-virginia/": {
+"fecha": "2026-12-22",
+"huella": "9f355ddd01cba378"
+},
+"https://thecalendartoday.com/us-state-holidays/wisconsin/": {
+"fecha": "2026-12-22",
+"huella": "767a17043ba08556"
+},
+"https://thecalendartoday.com/us-state-holidays/wyoming/": {
+"fecha": "2026-12-22",
+"huella": "1244b7b89071c285"
 },
 "https://thecalendartoday.com/va-payment-dates/": {
 "fecha": "2026-12-16",
@@ -333,6 +493,6 @@
 },
 "https://thecalendartoday.com/veterans-day/": {
 "fecha": "2026-12-22",
-"huella": "a4c9948d9658656f"
+"huella": "63648b103f06bb3e"
 }
 }

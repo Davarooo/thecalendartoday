@@ -1,0 +1,102 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendar Today//Statutory holidays//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Washington state holidays
+BEGIN:VEVENT
+UID:2027-01-01-bb1233d5ad@calendartoday
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year's Day
+URL:https://thecalendartoday.com/us-state-holidays/washington/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-18-d12078a0eb@calendartoday
+DTSTAMP:20270118T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Martin Luther King Jr. Day
+URL:https://thecalendartoday.com/us-state-holidays/washington/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-6a6183cdb0@calendartoday
+DTSTAMP:20270215T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Presidents' Day
+URL:https://thecalendartoday.com/us-state-holidays/washington/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-31-489483db04@calendartoday
+DTSTAMP:20270531T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Memorial Day
+URL:https://thecalendartoday.com/us-state-holidays/washington/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-18-b701a2ad9f@calendartoday
+DTSTAMP:20270618T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Juneteenth
+URL:https://thecalendartoday.com/us-state-holidays/washington/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-05-1bbec22d8a@calendartoday
+DTSTAMP:20270705T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:Independence Day
+URL:https://thecalendartoday.com/us-state-holidays/washington/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-06-334c8c2730@calendartoday
+DTSTAMP:20270906T000000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:Labor Day
+URL:https://thecalendartoday.com/us-state-holidays/washington/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-11-d228da7bf4@calendartoday
+DTSTAMP:20271111T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Veterans Day
+URL:https://thecalendartoday.com/us-state-holidays/washington/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-25-8ae5dbbc93@calendartoday
+DTSTAMP:20271125T000000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Thanksgiving Day
+URL:https://thecalendartoday.com/us-state-holidays/washington/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-26-0764a632af@calendartoday
+DTSTAMP:20271126T000000Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:Native American Heritage Day
+URL:https://thecalendartoday.com/us-state-holidays/washington/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-24-e37b411ea7@calendartoday
+DTSTAMP:20271224T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Christmas Day
+URL:https://thecalendartoday.com/us-state-holidays/washington/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-31-e5c1e28427@calendartoday
+DTSTAMP:20271231T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:New Year's Day 2028
+URL:https://thecalendartoday.com/us-state-holidays/washington/
+END:VEVENT
+END:VCALENDAR

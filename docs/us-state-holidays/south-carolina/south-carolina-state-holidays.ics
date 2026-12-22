@@ -1,0 +1,118 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendar Today//Statutory holidays//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:South Carolina state holidays
+BEGIN:VEVENT
+UID:2027-01-01-106af816b9@calendartoday
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year's Day
+URL:https://thecalendartoday.com/us-state-holidays/south-carolina/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-18-a7202034cc@calendartoday
+DTSTAMP:20270118T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Martin Luther King Jr. Day
+URL:https://thecalendartoday.com/us-state-holidays/south-carolina/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-02a8b67b49@calendartoday
+DTSTAMP:20270215T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Presidents' Day
+URL:https://thecalendartoday.com/us-state-holidays/south-carolina/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-10-216d67b76d@calendartoday
+DTSTAMP:20270510T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:Confederate Memorial Day
+URL:https://thecalendartoday.com/us-state-holidays/south-carolina/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-31-72b3dee17b@calendartoday
+DTSTAMP:20270531T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Memorial Day
+URL:https://thecalendartoday.com/us-state-holidays/south-carolina/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-05-130a2fa106@calendartoday
+DTSTAMP:20270705T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:Independence Day
+URL:https://thecalendartoday.com/us-state-holidays/south-carolina/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-06-85c2412471@calendartoday
+DTSTAMP:20270906T000000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:Labor Day
+URL:https://thecalendartoday.com/us-state-holidays/south-carolina/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-11-dc24da5e5a@calendartoday
+DTSTAMP:20271111T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Veterans Day
+URL:https://thecalendartoday.com/us-state-holidays/south-carolina/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-25-ff1588cff4@calendartoday
+DTSTAMP:20271125T000000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Thanksgiving Day
+URL:https://thecalendartoday.com/us-state-holidays/south-carolina/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-26-8827ad6914@calendartoday
+DTSTAMP:20271126T000000Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:Day after Thanksgiving
+URL:https://thecalendartoday.com/us-state-holidays/south-carolina/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-24-3fd0f3680f@calendartoday
+DTSTAMP:20271224T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Christmas Eve
+URL:https://thecalendartoday.com/us-state-holidays/south-carolina/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-27-8c34fd4ab4@calendartoday
+DTSTAMP:20271227T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Christmas Day
+URL:https://thecalendartoday.com/us-state-holidays/south-carolina/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-28-df65ac7c2c@calendartoday
+DTSTAMP:20271228T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:Day after Christmas
+URL:https://thecalendartoday.com/us-state-holidays/south-carolina/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-31-0d4bfdaf25@calendartoday
+DTSTAMP:20271231T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:New Year's Day 2028
+URL:https://thecalendartoday.com/us-state-holidays/south-carolina/
+END:VEVENT
+END:VCALENDAR

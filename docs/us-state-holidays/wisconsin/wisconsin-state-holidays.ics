@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendar Today//Statutory holidays//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Wisconsin state holidays
+BEGIN:VEVENT
+UID:2027-01-01-51badb8cf4@calendartoday
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year's Day
+URL:https://thecalendartoday.com/us-state-holidays/wisconsin/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-18-e5c4ebed36@calendartoday
+DTSTAMP:20270118T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Martin Luther King Jr. Day
+URL:https://thecalendartoday.com/us-state-holidays/wisconsin/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-31-d63a914ea8@calendartoday
+DTSTAMP:20270531T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Memorial Day
+URL:https://thecalendartoday.com/us-state-holidays/wisconsin/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-05-65b9a4860d@calendartoday
+DTSTAMP:20270705T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:Independence Day
+URL:https://thecalendartoday.com/us-state-holidays/wisconsin/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-06-6fbf903560@calendartoday
+DTSTAMP:20270906T000000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:Labor Day
+URL:https://thecalendartoday.com/us-state-holidays/wisconsin/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-25-fa5bf9ad47@calendartoday
+DTSTAMP:20271125T000000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Thanksgiving Day
+URL:https://thecalendartoday.com/us-state-holidays/wisconsin/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-24-ee4d665f6a@calendartoday
+DTSTAMP:20271224T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Christmas Eve
+URL:https://thecalendartoday.com/us-state-holidays/wisconsin/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-31-9b1f7f8aaa@calendartoday
+DTSTAMP:20271231T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:New Year's Eve
+URL:https://thecalendartoday.com/us-state-holidays/wisconsin/
+END:VEVENT
+END:VCALENDAR

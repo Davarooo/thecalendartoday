@@ -1,0 +1,110 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendar Today//Statutory holidays//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Louisiana state holidays
+BEGIN:VEVENT
+UID:2027-01-01-fa59acc645@calendartoday
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year's Day
+URL:https://thecalendartoday.com/us-state-holidays/louisiana/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-18-aad3ca8f31@calendartoday
+DTSTAMP:20270118T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Martin Luther King Jr. Day
+URL:https://thecalendartoday.com/us-state-holidays/louisiana/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-09-f3877f7d1f@calendartoday
+DTSTAMP:20270209T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Mardi Gras
+URL:https://thecalendartoday.com/us-state-holidays/louisiana/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-585b52001a@calendartoday
+DTSTAMP:20270215T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Presidents' Day
+URL:https://thecalendartoday.com/us-state-holidays/louisiana/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-26-33dadfa210@calendartoday
+DTSTAMP:20270326T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday
+URL:https://thecalendartoday.com/us-state-holidays/louisiana/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-31-1888de399f@calendartoday
+DTSTAMP:20270531T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Memorial Day
+URL:https://thecalendartoday.com/us-state-holidays/louisiana/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-18-c3f01dca3a@calendartoday
+DTSTAMP:20270618T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Juneteenth
+URL:https://thecalendartoday.com/us-state-holidays/louisiana/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-05-9b7cbbd5ba@calendartoday
+DTSTAMP:20270705T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:Independence Day
+URL:https://thecalendartoday.com/us-state-holidays/louisiana/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-06-a9ffd44d33@calendartoday
+DTSTAMP:20270906T000000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:Labor Day
+URL:https://thecalendartoday.com/us-state-holidays/louisiana/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-11-5bc91ac8e2@calendartoday
+DTSTAMP:20271111T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Veterans Day
+URL:https://thecalendartoday.com/us-state-holidays/louisiana/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-25-30b85a9b3c@calendartoday
+DTSTAMP:20271125T000000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Thanksgiving Day
+URL:https://thecalendartoday.com/us-state-holidays/louisiana/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-24-58ea5d36f2@calendartoday
+DTSTAMP:20271224T000000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Christmas Day
+URL:https://thecalendartoday.com/us-state-holidays/louisiana/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-31-ad40753574@calendartoday
+DTSTAMP:20271231T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:New Year's Day 2028
+URL:https://thecalendartoday.com/us-state-holidays/louisiana/
+END:VEVENT
+END:VCALENDAR

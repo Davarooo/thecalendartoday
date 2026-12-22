@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calendar Today//Statutory holidays//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Mississippi state holidays
+BEGIN:VEVENT
+UID:2027-01-01-1d5322b8a1@calendartoday
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year's Day
+URL:https://thecalendartoday.com/us-state-holidays/mississippi/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-18-2a4789ad32@calendartoday
+DTSTAMP:20270118T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Robert E. Lee's and Martin Luther King Jr.'s Birthdays
+URL:https://thecalendartoday.com/us-state-holidays/mississippi/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-5ac927150f@calendartoday
+DTSTAMP:20270215T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Presidents' Day
+URL:https://thecalendartoday.com/us-state-holidays/mississippi/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-26-8091298316@calendartoday
+DTSTAMP:20270426T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:Confederate Memorial Day
+URL:https://thecalendartoday.com/us-state-holidays/mississippi/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-31-c5782f93ee@calendartoday
+DTSTAMP:20270531T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Memorial Day
+URL:https://thecalendartoday.com/us-state-holidays/mississippi/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-05-076d544737@calendartoday
+DTSTAMP:20270705T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:Independence Day
+URL:https://thecalendartoday.com/us-state-holidays/mississippi/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-06-464978e668@calendartoday
+DTSTAMP:20270906T000000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:Labor Day
+URL:https://thecalendartoday.com/us-state-holidays/mississippi/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-11-20bcabc78e@calendartoday
+DTSTAMP:20271111T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Veterans Day
+URL:https://thecalendartoday.com/us-state-holidays/mississippi/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-25-2764f5dfa9@calendartoday
+DTSTAMP:20271125T000000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Thanksgiving Day
+URL:https://thecalendartoday.com/us-state-holidays/mississippi/
+END:VEVENT
+END:VCALENDAR
