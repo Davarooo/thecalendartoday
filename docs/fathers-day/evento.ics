@@ -3,11 +3,11 @@ VERSION:2.0
 PRODID:-//Calendario Hoy//Cuenta regresiva//ES
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:2027-06-20-1cf9c02657@calendariohoy
+UID:2027-06-20-e81cf5b332@calendariohoy
 DTSTAMP:20270620T000000Z
 DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270621
-SUMMARY:Father's Day in the US
-URL:https://thecalendartoday.com/fathers-day/us/
+SUMMARY:Father's Day
+URL:https://thecalendartoday.com/fathers-day/
 END:VEVENT
 END:VCALENDAR
