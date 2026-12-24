@@ -107,4 +107,12 @@ DTEND;VALUE=DATE:20271225
 SUMMARY:Christmas Day
 URL:https://thecalendartoday.com/us-state-holidays/illinois/
 END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-31-be2448ea70@calendartoday
+DTSTAMP:20271231T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:New Year's Day 2028
+URL:https://thecalendartoday.com/us-state-holidays/illinois/
+END:VEVENT
 END:VCALENDAR

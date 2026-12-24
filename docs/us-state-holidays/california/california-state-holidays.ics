@@ -28,11 +28,11 @@ SUMMARY:Presidents' Day
 URL:https://thecalendartoday.com/us-state-holidays/california/
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-03-31-e319a4a9d3@calendartoday
+UID:2027-03-31-32c43acb2f@calendartoday
 DTSTAMP:20270331T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
-SUMMARY:Cesar Chavez Day
+SUMMARY:Farmworkers Day
 URL:https://thecalendartoday.com/us-state-holidays/california/
 END:VEVENT
 BEGIN:VEVENT
@@ -100,11 +100,11 @@ SUMMARY:Presidents' Day
 URL:https://thecalendartoday.com/us-state-holidays/california/
 END:VEVENT
 BEGIN:VEVENT
-UID:2028-03-31-e319a4a9d3@calendartoday
+UID:2028-03-31-32c43acb2f@calendartoday
 DTSTAMP:20280331T000000Z
 DTSTART;VALUE=DATE:20280331
 DTEND;VALUE=DATE:20280401
-SUMMARY:Cesar Chavez Day
+SUMMARY:Farmworkers Day
 URL:https://thecalendartoday.com/us-state-holidays/california/
 END:VEVENT
 BEGIN:VEVENT
