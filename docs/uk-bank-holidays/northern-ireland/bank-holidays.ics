@@ -4,86 +4,6 @@ PRODID:-//Calendar Today//Statutory holidays//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Bank holidays in Northern Ireland
 BEGIN:VEVENT
-UID:2026-01-01-317f37a907@calendartoday
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20260101
-DTEND;VALUE=DATE:20260102
-SUMMARY:New Year’s Day
-URL:https://thecalendartoday.com/uk-bank-holidays/northern-ireland/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-03-17-6fb7cfe55d@calendartoday
-DTSTAMP:20260317T000000Z
-DTSTART;VALUE=DATE:20260317
-DTEND;VALUE=DATE:20260318
-SUMMARY:St Patrick’s Day
-URL:https://thecalendartoday.com/uk-bank-holidays/northern-ireland/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-04-03-2ed0c27438@calendartoday
-DTSTAMP:20260403T000000Z
-DTSTART;VALUE=DATE:20260403
-DTEND;VALUE=DATE:20260404
-SUMMARY:Good Friday
-URL:https://thecalendartoday.com/uk-bank-holidays/northern-ireland/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-04-06-ff09fb6450@calendartoday
-DTSTAMP:20260406T000000Z
-DTSTART;VALUE=DATE:20260406
-DTEND;VALUE=DATE:20260407
-SUMMARY:Easter Monday
-URL:https://thecalendartoday.com/uk-bank-holidays/northern-ireland/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-05-04-59a4ea504c@calendartoday
-DTSTAMP:20260504T000000Z
-DTSTART;VALUE=DATE:20260504
-DTEND;VALUE=DATE:20260505
-SUMMARY:Early May bank holiday
-URL:https://thecalendartoday.com/uk-bank-holidays/northern-ireland/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-05-25-e7374807e6@calendartoday
-DTSTAMP:20260525T000000Z
-DTSTART;VALUE=DATE:20260525
-DTEND;VALUE=DATE:20260526
-SUMMARY:Spring bank holiday
-URL:https://thecalendartoday.com/uk-bank-holidays/northern-ireland/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-07-13-83f4c3a865@calendartoday
-DTSTAMP:20260713T000000Z
-DTSTART;VALUE=DATE:20260713
-DTEND;VALUE=DATE:20260714
-SUMMARY:Battle of the Boyne (Orangemen’s Day) (substitute day)
-URL:https://thecalendartoday.com/uk-bank-holidays/northern-ireland/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-08-31-011141ccde@calendartoday
-DTSTAMP:20260831T000000Z
-DTSTART;VALUE=DATE:20260831
-DTEND;VALUE=DATE:20260901
-SUMMARY:Summer bank holiday
-URL:https://thecalendartoday.com/uk-bank-holidays/northern-ireland/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-25-afedfa4b03@calendartoday
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:Christmas Day
-URL:https://thecalendartoday.com/uk-bank-holidays/northern-ireland/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-28-016dd05298@calendartoday
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:Boxing Day (substitute day)
-URL:https://thecalendartoday.com/uk-bank-holidays/northern-ireland/
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-01-01-317f37a907@calendartoday
 DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270101
@@ -161,6 +81,86 @@ DTSTAMP:20271228T000000Z
 DTSTART;VALUE=DATE:20271228
 DTEND;VALUE=DATE:20271229
 SUMMARY:Boxing Day (substitute day)
+URL:https://thecalendartoday.com/uk-bank-holidays/northern-ireland/
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-01-03-d1e4398bb9@calendartoday
+DTSTAMP:20280103T000000Z
+DTSTART;VALUE=DATE:20280103
+DTEND;VALUE=DATE:20280104
+SUMMARY:New Year’s Day (substitute day)
+URL:https://thecalendartoday.com/uk-bank-holidays/northern-ireland/
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-03-17-6fb7cfe55d@calendartoday
+DTSTAMP:20280317T000000Z
+DTSTART;VALUE=DATE:20280317
+DTEND;VALUE=DATE:20280318
+SUMMARY:St Patrick’s Day
+URL:https://thecalendartoday.com/uk-bank-holidays/northern-ireland/
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-04-14-2ed0c27438@calendartoday
+DTSTAMP:20280414T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:Good Friday
+URL:https://thecalendartoday.com/uk-bank-holidays/northern-ireland/
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-04-17-ff09fb6450@calendartoday
+DTSTAMP:20280417T000000Z
+DTSTART;VALUE=DATE:20280417
+DTEND;VALUE=DATE:20280418
+SUMMARY:Easter Monday
+URL:https://thecalendartoday.com/uk-bank-holidays/northern-ireland/
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-05-01-59a4ea504c@calendartoday
+DTSTAMP:20280501T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:Early May bank holiday
+URL:https://thecalendartoday.com/uk-bank-holidays/northern-ireland/
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-05-29-e7374807e6@calendartoday
+DTSTAMP:20280529T000000Z
+DTSTART;VALUE=DATE:20280529
+DTEND;VALUE=DATE:20280530
+SUMMARY:Spring bank holiday
+URL:https://thecalendartoday.com/uk-bank-holidays/northern-ireland/
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-07-12-983e510419@calendartoday
+DTSTAMP:20280712T000000Z
+DTSTART;VALUE=DATE:20280712
+DTEND;VALUE=DATE:20280713
+SUMMARY:Battle of the Boyne (Orangemen’s Day)
+URL:https://thecalendartoday.com/uk-bank-holidays/northern-ireland/
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-08-28-011141ccde@calendartoday
+DTSTAMP:20280828T000000Z
+DTSTART;VALUE=DATE:20280828
+DTEND;VALUE=DATE:20280829
+SUMMARY:Summer bank holiday
+URL:https://thecalendartoday.com/uk-bank-holidays/northern-ireland/
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-12-25-afedfa4b03@calendartoday
+DTSTAMP:20281225T000000Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:Christmas Day
+URL:https://thecalendartoday.com/uk-bank-holidays/northern-ireland/
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-12-26-d2d6de19f0@calendartoday
+DTSTAMP:20281226T000000Z
+DTSTART;VALUE=DATE:20281226
+DTEND;VALUE=DATE:20281227
+SUMMARY:Boxing Day
 URL:https://thecalendartoday.com/uk-bank-holidays/northern-ireland/
 END:VEVENT
 END:VCALENDAR

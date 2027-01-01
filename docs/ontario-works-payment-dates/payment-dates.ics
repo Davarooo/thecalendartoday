@@ -4,14 +4,6 @@ PRODID:-//Calendar Today//Statutory holidays//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Ontario works payment dates 2027
 BEGIN:VEVENT
-UID:2026-11-30-11f5acc0ad@calendartoday
-DTSTAMP:20261130T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Ontario Works payment
-URL:https://thecalendartoday.com/ontario-works-payment-dates/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-31-11f5acc0ad@calendartoday
 DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20261231
